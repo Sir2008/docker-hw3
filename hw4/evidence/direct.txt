@@ -1,9 +1,0 @@
-hw4-admin
-Sun Dec 13 04:58:51 UTC 2026
-curl --connect-timeout 4 http://10.20.3.32:8080/
-curl: (28) Failed to connect to 10.20.3.32 port 8080 after 4002 ms: Timeout was reached
-curl exit code = 28
-Sun Dec 13 04:58:55 UTC 2026
-curl --connect-timeout 4 http://10.20.3.30:8080/
-curl: (28) Failed to connect to 10.20.3.30 port 8080 after 4002 ms: Timeout was reached
-curl exit code = 28

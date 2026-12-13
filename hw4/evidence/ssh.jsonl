@@ -1,1 +1,0 @@
-{"time": "2026-12-13T04:54:44+00:00", "ssh": "hw4-admin\nlo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             UP             10.20.1.28/24 metric 100 fe80::d20d:29ff:fe8e:b07a/64", "subnet": "10.20.1.0/24", "internal": "10.20.1.28", "external": "51.250.41.73"}
