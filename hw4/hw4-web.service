@@ -1,0 +1,11 @@
+[Unit]
+After=network-online.target
+Wants=network-online.target
+[Service]
+User=nobody
+Environment=HOST=0.0.0.0
+ExecStart=/usr/bin/python3 /opt/hw4/web.py
+Restart=on-failure
+NoNewPrivileges=yes
+[Install]
+WantedBy=multi-user.target

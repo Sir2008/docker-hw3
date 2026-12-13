@@ -1,0 +1,12 @@
+{"time": "2026-12-13T05:05:14+00:00", "ssh": "hw4-admin\nlo               UNKNOWN        127.0.0.1/8 ::1/128 \neth0             UP             10.20.1.28/24 metric 100 fe80::d20d:29ff:fe8e:b07a/64", "subnet": "10.20.1.0/24", "internal": "10.20.1.28", "external": "51.250.41.73"}
+{"time": "2026-12-13T05:05:14+00:00", "source": "hw4-admin", "destination": "89.169.131.223", "via_alb": "hw4-web-2"}
+{"time": "2026-12-13T05:05:14+00:00", "source": "hw4-admin", "destination": "89.169.131.223", "via_alb": "hw4-web-1"}
+{"time": "2026-12-13T05:05:15+00:00", "source": "hw4-admin", "destination": "89.169.131.223", "via_alb": "hw4-web-2"}
+{"time": "2026-12-13T05:05:15+00:00", "source": "hw4-admin", "destination": "89.169.131.223", "via_alb": "hw4-web-2"}
+{"time": "2026-12-13T05:05:15+00:00", "source": "hw4-admin", "destination": "89.169.131.223", "via_alb": "hw4-web-2"}
+{"time": "2026-12-13T05:05:15+00:00", "source": "hw4-admin", "destination": "89.169.131.223", "via_alb": "hw4-web-1"}
+{"time": "2026-12-13T05:05:16+00:00", "machine": "hw4-web-1", "address": {"address": "10.20.3.32"}, "security_groups": ["enpk2ie1fulfenus4kbp"]}
+{"time": "2026-12-13T05:05:16+00:00", "machine": "hw4-web-2", "address": {"address": "10.20.3.30"}, "security_groups": ["enpk2ie1fulfenus4kbp"]}
+{"time": "2026-12-13T05:05:16+00:00", "web_security": [{"id": "enp4ujivr1sugspvbo0t", "direction": "INGRESS", "ports": {"from_port": "22", "to_port": "22"}, "protocol_name": "TCP", "protocol_number": "6", "security_group_id": "enp36i0lngg9b0dictt4"}, {"id": "enpd4uir2p0elt0fjpd5", "direction": "INGRESS", "ports": {"from_port": "8080", "to_port": "8080"}, "protocol_name": "TCP", "protocol_number": "6", "security_group_id": "enpho1qp0c75fc85m3vt"}]}
+{"time": "2026-12-13T05:05:21+00:00", "source": "hw4-admin", "direct": "10.20.3.32:8080", "outcome": "timeout", "local_health": {"status": "ok", "hostname": "hw4-web-1"}}
+{"time": "2026-12-13T05:05:27+00:00", "source": "hw4-admin", "direct": "10.20.3.30:8080", "outcome": "timeout", "local_health": {"status": "ok", "hostname": "hw4-web-2"}}

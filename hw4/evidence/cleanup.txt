@@ -1,0 +1,17 @@
+yandex_alb_load_balancer.main[0]: Destruction complete after 1m47s
+yandex_alb_virtual_host.http[0]: Destruction complete after 1s
+yandex_alb_http_router.router[0]: Destruction complete after 0s
+yandex_alb_backend_group.web[0]: Destruction complete after 0s
+yandex_alb_target_group.web[0]: Destruction complete after 1s
+yandex_vpc_subnet.alb[0]: Destruction complete after 4s
+yandex_compute_instance.web["hw4-web-2"]: Destruction complete after 24s
+yandex_compute_instance.web["hw4-web-1"]: Destruction complete after 30s
+terraform_data.bootstrap[0]: Destruction complete after 0s
+yandex_vpc_security_group.web[0]: Destruction complete after 0s
+yandex_vpc_security_group.alb[0]: Destruction complete after 0s
+yandex_vpc_subnet.private[0]: Destruction complete after 5s
+yandex_compute_instance.admin: Destruction complete after 27s
+yandex_vpc_security_group.admin: Destruction complete after 0s
+yandex_vpc_subnet.admin: Destruction complete after 6s
+yandex_vpc_network.lab: Destruction complete after 0s
+Apply complete! Resources: 0 added, 0 changed, 16 destroyed.

@@ -1,0 +1,17 @@
+[
+  {
+    "name": "hw4-admin",
+    "id": "enp36i0lngg9b0dictt4",
+    "network_id": "enp7t9li7b070uiep2mc"
+  },
+  {
+    "name": "hw4-alb",
+    "id": "enpho1qp0c75fc85m3vt",
+    "network_id": "enp7t9li7b070uiep2mc"
+  },
+  {
+    "name": "hw4-web",
+    "id": "enpk2ie1fulfenus4kbp",
+    "network_id": "enp7t9li7b070uiep2mc"
+  }
+]

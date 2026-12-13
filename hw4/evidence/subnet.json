@@ -1,0 +1,29 @@
+[
+  {
+    "name": "hw4-admin",
+    "id": "fl8cl1f90qhspnr3gqkb",
+    "network_id": "enp7t9li7b070uiep2mc",
+    "zone_id": "ru-central1-d",
+    "v4_cidr_blocks": [
+      "10.20.1.0/24"
+    ]
+  },
+  {
+    "name": "hw4-alb",
+    "id": "fl8hernnj1pfvrgsn1j1",
+    "network_id": "enp7t9li7b070uiep2mc",
+    "zone_id": "ru-central1-d",
+    "v4_cidr_blocks": [
+      "10.20.2.0/24"
+    ]
+  },
+  {
+    "name": "hw4-private",
+    "id": "fl8kv01v01aeigji0neh",
+    "network_id": "enp7t9li7b070uiep2mc",
+    "zone_id": "ru-central1-d",
+    "v4_cidr_blocks": [
+      "10.20.3.0/24"
+    ]
+  }
+]

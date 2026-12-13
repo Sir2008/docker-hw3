@@ -1,0 +1,24 @@
+id: enpk2ie1fulfenus4kbp
+folder_id: b1glthiouvv9h5tcqm2i
+created_at: "2026-12-13T04:55:04Z"
+name: hw4-web
+network_id: enp7t9li7b070uiep2mc
+status: ACTIVE
+rules:
+  - id: enp4ujivr1sugspvbo0t
+    direction: INGRESS
+    ports:
+      from_port: "22"
+      to_port: "22"
+    protocol_name: TCP
+    protocol_number: "6"
+    security_group_id: enp36i0lngg9b0dictt4
+  - id: enpd4uir2p0elt0fjpd5
+    direction: INGRESS
+    ports:
+      from_port: "8080"
+      to_port: "8080"
+    protocol_name: TCP
+    protocol_number: "6"
+    security_group_id: enpho1qp0c75fc85m3vt
+
